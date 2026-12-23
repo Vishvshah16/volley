@@ -12,7 +12,7 @@ A Postman-style API testing desktop app for Mac. Not affiliated with or endorsed
 
 If you don't see **Open Anyway**, open the `.pkg` file again and go back to Settings. The button only shows for about an hour.
 
-Needs macOS 11 or later and a Mac with Apple silicon (M1 or newer). A Windows version is coming soon.
+Needs macOS 15 or later and a Mac with Apple silicon (M1 or newer). A Windows version is coming soon.
 
 ## Features
 
