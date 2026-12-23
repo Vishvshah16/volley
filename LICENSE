@@ -1,0 +1,27 @@
+VOLLEY FREEWARE LICENSE
+
+Copyright (c) 2026 Vishva Shah. All rights reserved.
+
+1. You may download, install and use Volley free of charge, for personal
+   or commercial purposes, on any number of devices.
+
+2. Except where the law gives you a right that cannot be waived, you may not:
+   a. modify, adapt, translate or create derivative works of Volley;
+   b. reverse engineer, decompile or disassemble Volley;
+   c. redistribute, sell, rent or sublicense Volley, or host copies of it.
+      Please link to the official download page instead;
+   d. remove or alter any copyright or license notice.
+
+3. No right to Volley's source code, name or icon is granted. Files you
+   create with Volley are yours.
+
+4. Volley includes third-party components under their own licenses, listed
+   in THIRD-PARTY-NOTICES.txt. Nothing here limits your rights under them.
+   In particular, you may replace or modify the LGPL-licensed Qt and PySide6
+   libraries, and reverse engineer Volley as needed to debug such changes.
+
+5. Your rights under this license end if you break its terms.
+
+6. VOLLEY IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED. TO THE EXTENT PERMITTED BY LAW, THE AUTHOR IS NOT LIABLE FOR ANY
+   DAMAGES ARISING FROM ITS USE, INCLUDING LOSS OF DATA.
