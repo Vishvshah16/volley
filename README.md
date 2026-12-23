@@ -1,8 +1,8 @@
 # Volley
 
-A Postman-style API testing desktop app for Mac. Not affiliated with or endorsed by Postman.
+A Postman-style API testing desktop app for Mac and Windows. Not affiliated with or endorsed by Postman.
 
-## Install
+## Install on Mac
 
 1. Download the `.pkg` file from the [latest release](https://github.com/Vishvshah16/volley/releases/latest) and open it.
 2. macOS will say it can't verify the file, because Volley isn't registered with Apple yet. Click **Done**, not Move to Trash.
@@ -12,7 +12,15 @@ A Postman-style API testing desktop app for Mac. Not affiliated with or endorsed
 
 If you don't see **Open Anyway**, open the `.pkg` file again and go back to Settings. The button only shows for about an hour.
 
-Needs macOS 15 or later and a Mac with Apple silicon (M1 or newer). A Windows version is coming soon.
+Needs macOS 15 or later and a Mac with Apple silicon (M1 or newer).
+
+## Install on Windows
+
+1. Download the `.exe` file from the [latest release](https://github.com/Vishvshah16/volley/releases/latest) and open it.
+2. If Windows shows a SmartScreen warning, click **More info**, then **Run anyway**. It appears because the installer isn't code-signed yet.
+3. Follow the installer, then open Volley from the Start menu.
+
+Needs 64-bit Windows 10 or 11.
 
 ## Features
 
@@ -27,7 +35,7 @@ Needs macOS 15 or later and a Mac with Apple silicon (M1 or newer). A Windows ve
 - Copy a request as cURL, Python, JavaScript or HTTPie
 - Cookie jar and request history
 - Light, dark and follow-system themes
-- Your collections and history are stored on your Mac, in `~/.volley`
+- Your collections and history are stored on your computer, in the `.volley` folder in your home folder
 
 ## License
 
